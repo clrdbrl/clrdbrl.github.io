@@ -27,10 +27,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css?v=eadded24">
+<link rel="stylesheet" href="/assets/css/style.css?v=a5e2e3ca">
 
 <script src="/assets/js/gsap.min.js?v=47da594c" defer></script>
-<script src="/assets/js/main.js?v=a39495c3" defer></script>
+<script src="/assets/js/main.js?v=31d5e55a" defer></script>
 </head>
 <body>
 <div class="loader" aria-hidden="true">
@@ -86,22 +86,9 @@
   </div>
 </aside>
 
-<main id="app" tabindex="-1"><section class="page-head wrap" data-reveal><h1>Projects</h1></section>
+<main id="app" tabindex="-1"><section class="page-head wrap" data-reveal><div class="ph-row"><h1 class="ph-title">Projects</h1>
+      <div class="ph-tools"><span class="ph-count">5 projects</span><button class="vb" type="button" aria-pressed="false"><span class="lr" aria-hidden="true"></span><span class="sr vb-sr"></span></button></div></div></section>
   <section class="wrap">
-    <div class="filters" data-reveal>
-      <div class="gsel">
-    <button class="gsel-trigger" type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="gsel-list" aria-label="Filter projects"><span class="gsel-label">All projects</span><span class="gsel-end"><span class="gsel-cnt" aria-hidden="true">5 projects</span><span class="gsel-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></span></button>
-    <div class="gsel-menu" data-state="closed" data-side="bottom" hidden>
-      <div class="gsel-list" id="gsel-list" role="listbox" aria-label="Filter projects"><span class="gsel-pill" aria-hidden="true"></span>
-        <div class="gsel-opt" role="option" id="gsel-0" data-index="0" data-value="" aria-selected="true"><span class="gsel-name">All projects</span><span class="gsel-tag">5 projects</span><span class="gsel-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div><div class="gsel-opt" role="option" id="gsel-1" data-index="1" data-value="UX" aria-selected="false"><span class="gsel-name">UX Design</span><span class="gsel-tag">3 projects</span><span class="gsel-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div><div class="gsel-opt" role="option" id="gsel-2" data-index="2" data-value="UI" aria-selected="false"><span class="gsel-name">UI Design</span><span class="gsel-tag">5 projects</span><span class="gsel-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div><div class="gsel-opt" role="option" id="gsel-3" data-index="3" data-value="Branding" aria-selected="false"><span class="gsel-name">Branding</span><span class="gsel-tag">5 projects</span><span class="gsel-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div>
-      </div>
-    </div>
-  </div>
-      <div class="filters-end">
-        <span class="count sr" aria-live="polite">5 projects</span>
-        <button class="vb" type="button" aria-pressed="false"><span class="lr" aria-hidden="true"></span><span class="sr vb-sr"></span></button>
-      </div>
-    </div>
     <ul class="proj-list">
       <li data-tags="Branding UX UI" data-reveal>
         <a class="proj" href="/en/projects/grpf/"><div class="proj-cover is-mk" style="--c:#FF6A55" data-mk="mk_grpf"><img src="/images/projets/grpf/grpf-banniere.webp?v=43e4706b" alt=""></div>
@@ -136,6 +123,11 @@
       <h2 data-i18n="footTitle">Have a project in mind?</h2>
       <a class="btn btn-light fill" href="/en/contact/" data-path="/contact/" data-i18n="footBtn">Get in touch</a>
       <div class="footer-bottom">
+        <div class="foot-legal">
+          <span>© <span class="js-year">2026</span> CD Pixel Studio</span>
+          <span class="foot-sep" aria-hidden="true"></span>
+          <a class="ul" href="/en/legal-notice/" data-path="/mentions-legales/" data-i18n="legalLink">Legal notice</a>
+        </div>
         <div class="socials foot-socials">
               <span class="soc-label" data-i18n="socials">Social media</span>
               <ul data-i18n-aria="socialsAria" aria-label="Social media">
@@ -147,11 +139,6 @@
               <span class="soc-label" data-i18n="footPortfolio">Portfolio</span>
               <ul><li><a class="ul" href="/en/projects/" data-path="/projets/" data-i18n="footProjects">Discover the projects</a></li></ul>
             </div>
-        <hr class="divider">
-        <button class="to-top" type="button">
-          <span data-i18n="toTop">Back to top</span>
-          <span class="circle fill" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"></path></svg></span>
-        </button>
       </div>
     </div>
   </div>

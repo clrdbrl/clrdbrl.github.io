@@ -27,10 +27,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css?v=eadded24">
+<link rel="stylesheet" href="/assets/css/style.css?v=a5e2e3ca">
 
 <script src="/assets/js/gsap.min.js?v=47da594c" defer></script>
-<script src="/assets/js/main.js?v=a39495c3" defer></script>
+<script src="/assets/js/main.js?v=31d5e55a" defer></script>
 </head>
 <body>
 <div class="loader" aria-hidden="true">
@@ -88,10 +88,9 @@
 
 <main id="app" tabindex="-1">
   <section class="about-hero wrap">
-    <div data-reveal>
-      <h1>About</h1>
-      <p class="lead">After several years in communication and marketing, I chose to specialise in the web, where brand identity meets user experience. Today, I design websites that showcase brands, interfaces that make interactions easier and visual identities that reveal what makes them unique.</p>
-      <div class="btn-row"><a class="btn btn-ink fill" href="/en/contact/">Get in touch</a></div>
+    <div class="ph-row" data-reveal>
+      <h1 class="ph-title">About</h1>
+      <button class="btn btn-ink fill" type="button" data-scroll="parcours">View my résumé</button>
     </div>
   </section>
 
@@ -148,7 +147,7 @@
       </li></ul>
   </section>
 
-  <section class="section wrap cv" aria-labelledby="cv-t">
+  <section class="section wrap cv" id="parcours" aria-labelledby="cv-t">
     <div class="cv-side" data-reveal><h2 class="sec-title" id="cv-t">My journey</h2><p class="sec-lead">From marketing to design, a path that taught me to think about the brand, the message and the user at the same time.</p></div>
     <div class="cv-col">
       <div><h3 class="cv-sub">Experience</h3><ol class="timeline"><span class="tl-progress" aria-hidden="true"></span>
@@ -237,6 +236,11 @@
       <h2 data-i18n="footTitle">Have a project in mind?</h2>
       <a class="btn btn-light fill" href="/en/contact/" data-path="/contact/" data-i18n="footBtn">Get in touch</a>
       <div class="footer-bottom">
+        <div class="foot-legal">
+          <span>© <span class="js-year">2026</span> CD Pixel Studio</span>
+          <span class="foot-sep" aria-hidden="true"></span>
+          <a class="ul" href="/en/legal-notice/" data-path="/mentions-legales/" data-i18n="legalLink">Legal notice</a>
+        </div>
         <div class="socials foot-socials">
               <span class="soc-label" data-i18n="socials">Social media</span>
               <ul data-i18n-aria="socialsAria" aria-label="Social media">
@@ -248,11 +252,6 @@
               <span class="soc-label" data-i18n="footPortfolio">Portfolio</span>
               <ul><li><a class="ul" href="/en/projects/" data-path="/projets/" data-i18n="footProjects">Discover the projects</a></li></ul>
             </div>
-        <hr class="divider">
-        <button class="to-top" type="button">
-          <span data-i18n="toTop">Back to top</span>
-          <span class="circle fill" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"></path></svg></span>
-        </button>
       </div>
     </div>
   </div>

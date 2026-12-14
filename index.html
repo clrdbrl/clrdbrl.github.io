@@ -28,10 +28,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css?v=eadded24">
+<link rel="stylesheet" href="/assets/css/style.css?v=a5e2e3ca">
 
 <script src="/assets/js/gsap.min.js?v=47da594c" defer></script>
-<script src="/assets/js/main.js?v=a39495c3" defer></script>
+<script src="/assets/js/main.js?v=31d5e55a" defer></script>
 </head>
 <body>
 <div class="loader" aria-hidden="true">
@@ -89,13 +89,13 @@
 
 <main id="app" tabindex="-1">
   <section class="hero wrap">
-    <p class="status"><span class="dot" aria-hidden="true"></span>Ouverte aux nouvelles opportunités</p>
-    <h1><span class="sr">CD Pixel Studio, </span><span class="line"><span>Designer</span></span><span class="line"><span>Digital</span></span></h1>
-    <p class="hero-lead">En tant que UI/UX & Brand designer, j’accompagne les marques dans leur stratégie, de l’identité visuelle jusqu’à l’interface.</p>
-    <div class="btn-row">
-      <a class="btn btn-ink fill" href="/projets/">Voir mes projets</a>
-      <a class="btn btn-outline fill" href="/contact/">Me contacter</a>
+    <div class="ph-row">
+      <h1 class="ph-title ph-xl"><span class="sr">CD Pixel Studio, </span><span class="line"><span>Designer</span></span><span class="line"><span>Digital</span></span></h1>
+      <div class="btn-row">
+        <a class="btn btn-ink fill" href="/projets/">Explorer les projets</a>
+      </div>
     </div>
+    <p class="hero-lead">En tant que UI/UX & Brand designer, j’accompagne les marques dans leur stratégie, de l’identité visuelle jusqu’à l’interface.</p>
   </section>
 
 
@@ -125,67 +125,47 @@
       </li></ul>
   </section>
 
-  <section class="wrap section home-method"><div class="method">
+  <section class="wrap section home-method"><div class="method"><div class="ap-stage">
     <div class="sec-head" data-reveal><h2 class="sec-title">Mon approche</h2></div>
-    <ol class="ap-list">
-      <li class="ap-row" data-reveal>
+    <div class="ap-win" data-reveal><div class="ap-track"><ol class="ap-list">
+      <li class="ap-row">
         <div class="ap-head">
-          <p class="ap-count">Étape 1 sur 4</p>
-          <h3 class="ap-h">Comprendre</h3>
-          <p class="ap-tag">Immersion et cadrage</p>
-          <button class="ap-toggle" type="button" aria-expanded="false" aria-controls="ap-p1"><span class="ul">Voir le détail</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <p class="ap-count">Étape 1<span class="sr"> / 4</span></p>
+          <h3 class="ap-h">Cadrage</h3>
         </div>
-        <div class="ap-body" id="ap-p1"><div class="ap-inner">
-          <p class="ap-tag ap-tag-m">Immersion et cadrage</p>
-          <p class="ap-text">Définition des objectifs, des cibles et du positionnement lors d’un atelier de cadrage. Analyse concurrentielle et audit des supports existants afin d’identifier les enjeux et de définir les priorités du projet.</p>
-        </div></div>
+        <div class="ap-body"><p class="ap-text">Définition des objectifs, des cibles et du positionnement lors d’un atelier de cadrage. Analyse concurrentielle et audit des supports existants afin d’identifier les enjeux et de définir les priorités du projet.</p></div>
       </li>
-      <li class="ap-row" data-reveal>
+      <li class="ap-row">
         <div class="ap-head">
-          <p class="ap-count">Étape 2 sur 4</p>
-          <h3 class="ap-h">Structurer</h3>
-          <p class="ap-tag">Stratégie et architecture</p>
-          <button class="ap-toggle" type="button" aria-expanded="false" aria-controls="ap-p2"><span class="ul">Voir le détail</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <p class="ap-count">Étape 2<span class="sr"> / 4</span></p>
+          <h3 class="ap-h">Stratégie</h3>
         </div>
-        <div class="ap-body" id="ap-p2"><div class="ap-inner">
-          <p class="ap-tag ap-tag-m">Stratégie et architecture</p>
-          <p class="ap-text">Définition de la plateforme de marque et des messages clés, puis élaboration de l’architecture des contenus et des parcours utilisateurs. Conception des zonings et wireframes pour structurer les supports et valider les fondations du projet avant la création.</p>
-        </div></div>
+        <div class="ap-body"><p class="ap-text">Définition de la plateforme de marque et des messages clés, puis élaboration de l’architecture des contenus et des parcours utilisateurs. Conception des zonings et wireframes pour structurer les supports et valider les fondations du projet avant la création.</p></div>
       </li>
-      <li class="ap-row" data-reveal>
+      <li class="ap-row">
         <div class="ap-head">
-          <p class="ap-count">Étape 3 sur 4</p>
-          <h3 class="ap-h">Concevoir</h3>
-          <p class="ap-tag">Création et itérations</p>
-          <button class="ap-toggle" type="button" aria-expanded="false" aria-controls="ap-p3"><span class="ul">Voir le détail</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <p class="ap-count">Étape 3<span class="sr"> / 4</span></p>
+          <h3 class="ap-h">Création</h3>
         </div>
-        <div class="ap-body" id="ap-p3"><div class="ap-inner">
-          <p class="ap-tag ap-tag-m">Création et itérations</p>
-          <p class="ap-text">Exploration de plusieurs pistes créatives et définition d’une direction artistique. Déclinaison de la piste retenue en identité visuelle, maquettes desktop et mobile, puis réalisation d’un prototype interactif soumis à des tests utilisateurs.</p>
-        </div></div>
+        <div class="ap-body"><p class="ap-text">Exploration de plusieurs pistes créatives et définition d’une direction artistique. Déclinaison de la piste retenue en identité visuelle, maquettes desktop et mobile, puis réalisation d’un prototype interactif soumis à des tests utilisateurs.</p></div>
       </li>
-      <li class="ap-row" data-reveal>
+      <li class="ap-row">
         <div class="ap-head">
-          <p class="ap-count">Étape 4 sur 4</p>
-          <h3 class="ap-h">Livrer</h3>
-          <p class="ap-tag">Déploiement et transmission</p>
-          <button class="ap-toggle" type="button" aria-expanded="false" aria-controls="ap-p4"><span class="ul">Voir le détail</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <p class="ap-count">Étape 4<span class="sr"> / 4</span></p>
+          <h3 class="ap-h">Livraison</h3>
         </div>
-        <div class="ap-body" id="ap-p4"><div class="ap-inner">
-          <p class="ap-tag ap-tag-m">Déploiement et transmission</p>
-          <p class="ap-text">Finalisation de la charte graphique, du design system et des fichiers sources prêts à l’emploi. Accompagnement de la production et de l’intégration jusqu’à la mise en ligne, suivi d’un contrôle qualité final.</p>
-        </div></div>
-      </li></ol>
-    <div class="ap-cta" data-reveal><a class="btn btn-ink fill" href="/contact/">Échanger sur votre projet</a></div>
-  </div></section>
+        <div class="ap-body"><p class="ap-text">Finalisation de la charte graphique, du design system et des fichiers sources prêts à l’emploi. Accompagnement de la production et de l’intégration jusqu’à la mise en ligne, suivi d’un contrôle qualité final.</p></div>
+      </li></ol></div></div>
+    <div class="ap-cta"><a class="btn btn-ink fill" href="/contact/">Échanger sur votre projet</a></div>
+  </div></div></section>
 
 
   <section class="statements wrap" aria-label="Ma vision du design">
-    <div class="stmt" data-fill data-reveal><h2 data-words>Des interfaces qui se comprennent au premier regard.</h2></div><div class="stmt" data-fill data-reveal><h2 data-words>Des marques qui se retiennent.</h2></div><div class="stmt" data-fill data-reveal><h2 data-words>Des expériences qui se vivent.</h2></div>
+    <div class="stmt" data-fill data-reveal><h2 data-words>Des interfaces qui se comprennent au premier regard</h2></div><div class="stmt" data-fill data-reveal><h2 data-words>Des marques qui se retiennent</h2></div><div class="stmt" data-fill data-reveal><h2 data-words>Des expériences qui se vivent</h2></div>
   </section>
 
   <section class="ll-sec wrap" aria-label="Entreprises et marques accompagnées">
-    <div class="ll" data-reveal style="--ll-h:30px;--ll-gap:88px"><div class="ll-track"><ul class="ll-list"><li class="ll-item"><img src="/images/logos/groupe-apb.png?v=487e8c86" alt="Groupe APB" draggable="false" style="height:33px"></li><li class="ll-item"><img src="/images/logos/alan-allman-associates.png?v=b451b331" alt="Alan Allman Associates" draggable="false" style="height:42px"></li><li class="ll-item"><img src="/images/logos/grpf.png?v=f5273b95" alt="GRPF" draggable="false" style="height:30px"></li><li class="ll-item"><img src="/images/logos/ited.png?v=42644b75" alt="ITED" draggable="false" style="height:30px"></li><li class="ll-item"><img src="/images/logos/groupe-apb-pro.png?v=75e4b289" alt="Groupe APB Pro" draggable="false" style="height:35px"></li><li class="ll-item"><img src="/images/logos/2m-energie.png?v=0a0dc06c" alt="2M Energie" draggable="false" style="height:42px"></li><li class="ll-item"><img src="/images/logos/nyro.png?v=19e4be0f" alt="NYRO" draggable="false" style="height:35px"></li></ul></div></div>
+    <div class="ll" data-reveal style="--ll-h:30px;--ll-gap:88px"><div class="ll-track"><ul class="ll-list"><li class="ll-item"><img src="/images/logos/groupe-apb.png?v=487e8c86" alt="Groupe APB" draggable="false" style="height:33px"></li><li class="ll-item"><img src="/images/logos/alan-allman-associates.png?v=b451b331" alt="Alan Allman Associates" draggable="false" style="height:42px"></li><li class="ll-item"><img src="/images/logos/grpf.png?v=f5273b95" alt="GRPF" draggable="false" style="height:30px"></li><li class="ll-item"><img src="/images/logos/ited.png?v=42644b75" alt="ITED" draggable="false" style="height:30px"></li><li class="ll-item"><img src="/images/logos/2m-energie.png?v=0a0dc06c" alt="2M Energie" draggable="false" style="height:42px"></li><li class="ll-item"><img src="/images/logos/nyro.png?v=19e4be0f" alt="NYRO" draggable="false" style="height:35px"></li></ul></div></div>
   </section>
   <section class="section wrap" aria-labelledby="life-t">
     <div class="sec-head" data-reveal><h2 class="sec-title" id="life-t">En dehors des écrans</h2></div>
@@ -229,6 +209,11 @@
       <h2 data-i18n="footTitle">Un projet en tête&nbsp;?</h2>
       <a class="btn btn-light fill" href="/contact/" data-path="/contact/" data-i18n="footBtn">Me contacter</a>
       <div class="footer-bottom">
+        <div class="foot-legal">
+          <span>© <span class="js-year">2026</span> CD Pixel Studio</span>
+          <span class="foot-sep" aria-hidden="true"></span>
+          <a class="ul" href="/mentions-legales/" data-path="/mentions-legales/" data-i18n="legalLink">Mentions légales</a>
+        </div>
         <div class="socials foot-socials">
               <span class="soc-label" data-i18n="socials">Réseaux sociaux</span>
               <ul data-i18n-aria="socialsAria" aria-label="Réseaux sociaux">
@@ -240,11 +225,6 @@
               <span class="soc-label" data-i18n="footPortfolio">Portfolio</span>
               <ul><li><a class="ul" href="/projets/" data-path="/projets/" data-i18n="footProjects">Découvrir les projets</a></li></ul>
             </div>
-        <hr class="divider">
-        <button class="to-top" type="button">
-          <span data-i18n="toTop">Revenir en haut de page</span>
-          <span class="circle fill" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"></path></svg></span>
-        </button>
       </div>
     </div>
   </div>

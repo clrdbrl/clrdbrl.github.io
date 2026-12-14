@@ -684,7 +684,7 @@ var LANG="fr";
 if(PATH_MODE){if(/^\/en(\/|$)/.test(location.pathname))LANG="en"}
 else{try{var saved=localStorage.getItem("cd-lang");if(saved==="en"||saved==="fr")LANG=saved}catch(e){}}
 /* Adresse d'une page dans la langue courante */
-var EN_SEG={"projets":"projects","a-propos":"about"};
+var EN_SEG={"projets":"projects","a-propos":"about","mentions-legales":"legal-notice"};
 function u(p){
   if(!PATH_MODE)return "#"+p;
   if(LANG!=="en")return p;
@@ -705,22 +705,22 @@ fr:{
   themeDark:"Passer en mode sombre", themeLight:"Passer en mode clair", menuOpen:"Ouvrir le menu", menuClose:"Fermer le menu", langSwitch:"EN", langAria:"Switch to English",
   navHome:"Accueil", navProjects:"Projets", navAbout:"À propos", navContact:"Contact", smMenu:"Menu", smClose:"Fermer",
   socials:"Réseaux sociaux", socialsAria:"Réseaux sociaux", newTab:" (nouvel onglet)",
-  footTitle:"Un projet en tête ?", footPortfolio:"Portfolio", footProjects:"Découvrir les projets", footBtn:"Me contacter", toTop:"Revenir en haut de page",
+  footTitle:"Un projet en tête ?", footPortfolio:"Portfolio", footProjects:"Découvrir les projets", footBtn:"Me contacter", 
   status:"Ouverte aux nouvelles opportunités",
   heroL1:"Designer", heroL2:"Digital",
   heroP:"En tant que UI/UX & Brand designer, j’accompagne les marques dans leur stratégie, de l’identité visuelle jusqu’à l’interface.",
-  ctaProjects:"Voir mes projets", 
+   heroCta:"Explorer les projets", legalLink:"Mentions légales", tLegal:"Mentions légales", 
   storyAria:"Ma vision du design",
-  story:["Des interfaces qui se comprennent au premier regard.","Des marques qui se retiennent.","Des expériences qui se vivent."],
+  story:["Des interfaces qui se comprennent au premier regard","Des marques qui se retiennent","Des expériences qui se vivent"],
   expTitle:"Missions", seeMore:"Verso", seeBack:"Recto", 
   featTitle:"Projets", 
   backProjects:"Retour aux projets",
   moreTitle:function(n){return n+(n>1?" autres projets vous attendent":" autre projet vous attend")}, moreHead:"Voir plus<br>de projets", moreBtn:"Découvrir",
-  methodTitle:"Mon approche", apMore:"Voir le détail", apLess:"Masquer", ctLead:"Alternance, mission freelance ou projet de marque, discutons de ce que nous pourrions construire.", llAria:"Entreprises et marques accompagnées", stpNext:"Suivant", stpDone:"Échanger sur votre projet", stepOut:"Livrables", stepOf:function(i,n){return "Étape "+i+" sur "+n},
+  methodTitle:"Mon approche",    llAria:"Entreprises et marques accompagnées",  stpDone:"Échanger sur votre projet",   stepN:function(i){return "Étape "+i},
   cvTitle:"Mon parcours", cvLead:"Du marketing au design, un chemin qui m’a appris à penser à la fois à la marque, au message et à l’utilisateur.",
   expSub:"Expériences", eduSub:"Formations", 
   
-  loading:"Chargement…", viewGrid:"Grille", viewList:"Liste", viewGridA:"Afficher les projets en grille", viewListA:"Afficher les projets en liste", filterAll:"Tous les projets", filterAria:"Filtrer les projets", nProjects:function(n){return n+(n>1?" projets":" projet")},
+  loading:"Chargement…", viewGrid:"Grille", viewList:"Liste", viewGridA:"Afficher les projets en grille", viewListA:"Afficher les projets en liste", nProjects:function(n){return n+(n>1?" projets":" projet")},
   allProjects:"Tous les projets", role:"Rôle", company:"Entreprise", year:"Année", tools:"Outils", todo:"À compléter",
   descTodo:"Description de l’entreprise à compléter.", cursorCard:"Découvrir", cursorVisit:"Visiter", footTime:"Basée à Paris", moreTitle:"Autres projets", carAria:"Carrousel des autres projets", tocAria:"Sommaire du projet",
   chResults:"En chiffres",
@@ -729,7 +729,7 @@ fr:{
   emptyVisuals:"Les visuels de ce projet arrivent bientôt.",
   ch:{identity:"Identité de marque", applications:"Déclinaisons", website:"Site web",onepage:"One-page",onepages:"One-pages", mobile:"Version mobile", desktop:"Version desktop", universe:"Univers visuel", campaign:"Campagne d\u2019affichage"},
   
-  aboutHi:"À propos",
+  aboutHi:"À propos", aboutCv:"Accéder à mon CV",
   aboutLead:"Après plusieurs années dans la communication et le marketing, j’ai choisi de me spécialiser dans le domaine du web, au croisement de l’identité de marque et de l’expérience utilisateur. Aujourd’hui, je conçois des sites qui valorisent les marques, des interfaces qui facilitent les interactions et des identités visuelles qui en révèlent la singularité.",
   
   
@@ -737,7 +737,7 @@ fr:{
   
   copy:"Copier l’adresse", copied:"Adresse copiée", copyOk:"L’adresse e-mail a été copiée.",
   copyFail:"La copie n’a pas fonctionné, sélectionnez l’adresse ci-dessus pour la copier.",
-  ctTitle:"Travaillons<br>ensemble", ctWrite:"Écrire un message", ctSubject:"Prise de contact", ctFastT:"Réponse sous 48 h", ctFast:"Un projet, une mission ou une simple question ? Écrivez-moi, je reviens vers vous rapidement avec de premières pistes concrètes.", ctCopied:"Copiée", ctMailK:"Me contacter par e-mail", 
+  ctTitle:"Travaillons<br>Ensemble", ctWrite:"Écrire un message", ctSubject:"Prise de contact", ctFastT:"Réponse sous 48 h", ctFast:"Un projet, une mission ou une simple question ? Discutons de ce que nous pourrions construire.", ctCopied:"Copiée", ctMailK:"Me contacter par e-mail", 
   
   nfTitle:"Cette page n’existe pas", nfLink:"Revenir à l’accueil"
 },
@@ -751,22 +751,22 @@ en:{
   themeDark:"Switch to dark mode", themeLight:"Switch to light mode", menuOpen:"Open menu", menuClose:"Close menu", langSwitch:"FR", langAria:"Passer en français",
   navHome:"Home", navProjects:"Projects", navAbout:"About", navContact:"Contact", smMenu:"Menu", smClose:"Close",
   socials:"Social media", socialsAria:"Social media", newTab:" (opens in a new tab)",
-  footTitle:"Have a project in mind?", footPortfolio:"Portfolio", footProjects:"Discover the projects", footBtn:"Get in touch", toTop:"Back to top",
+  footTitle:"Have a project in mind?", footPortfolio:"Portfolio", footProjects:"Discover the projects", footBtn:"Get in touch", 
   status:"Open to new opportunities",
   heroL1:"Digital", heroL2:"Designer",
   heroP:"As a UI/UX & Brand designer, I help brands shape their strategy, from visual identity to interface.",
-  ctaProjects:"See my projects", 
+   heroCta:"Explore the projects", legalLink:"Legal notice", tLegal:"Legal notice", 
   storyAria:"My design vision",
-  story:["Interfaces that make sense at first glance.","Brands people remember.","Experiences that are felt."],
+  story:["Interfaces that make sense at first glance","Brands people remember","Experiences that are felt"],
   expTitle:"Missions", seeMore:"Back", seeBack:"Front", 
   featTitle:"Projects", 
   backProjects:"Back to projects",
   moreTitle:function(n){return n+(n>1?" more projects are waiting for you":" more project is waiting for you")}, moreHead:"See more<br>projects", moreBtn:"Discover",
-  methodTitle:"My approach", apMore:"See details", apLess:"Hide", ctLead:"Work-study, freelance mission or brand project, let’s talk about what we could build.", llAria:"Companies and brands I worked with", stpNext:"Next", stpDone:"Discuss your project", stepOut:"Deliverables", stepOf:function(i,n){return "Step "+i+" of "+n},
+  methodTitle:"My approach",    llAria:"Companies and brands I worked with",  stpDone:"Discuss your project",   stepN:function(i){return "Step "+i},
   cvTitle:"My journey", cvLead:"From marketing to design, a path that taught me to think about the brand, the message and the user at the same time.",
   expSub:"Experience", eduSub:"Education", 
   
-  loading:"Loading…", viewGrid:"Grid", viewList:"List", viewGridA:"Show projects as a grid", viewListA:"Show projects as a list", filterAll:"All projects", filterAria:"Filter projects", nProjects:function(n){return n+(n>1?" projects":" project")},
+  loading:"Loading…", viewGrid:"Grid", viewList:"List", viewGridA:"Show projects as a grid", viewListA:"Show projects as a list", nProjects:function(n){return n+(n>1?" projects":" project")},
   allProjects:"All projects", role:"Role", company:"Company", year:"Year", tools:"Tools", todo:"To be completed",
   descTodo:"Company description to be completed.", cursorCard:"Discover", cursorVisit:"Visit", footTime:"Based in Paris", moreTitle:"Other projects", carAria:"Other projects carousel", tocAria:"Project contents",
   chResults:"In numbers",
@@ -775,7 +775,7 @@ en:{
   emptyVisuals:"Visuals for this project are coming soon.",
   ch:{identity:"Brand identity", applications:"Applications", website:"Website",onepage:"One-page",onepages:"One-pages", mobile:"Mobile version", desktop:"Desktop version", universe:"Visual universe", campaign:"Billboard campaign"},
   
-  aboutHi:"About",
+  aboutHi:"About", aboutCv:"View my résumé",
   aboutLead:"After several years in communication and marketing, I chose to specialise in the web, where brand identity meets user experience. Today, I design websites that showcase brands, interfaces that make interactions easier and visual identities that reveal what makes them unique.",
   
   
@@ -783,13 +783,12 @@ en:{
   
   copy:"Copy address", copied:"Address copied", copyOk:"The email address has been copied.",
   copyFail:"Copying didn’t work, select the address above to copy it.",
-  ctTitle:"Let’s work<br>together", ctWrite:"Write a message", ctSubject:"Getting in touch", ctFastT:"Reply within 48 hours", ctFast:"A project, an assignment or a simple question? Write to me, I’ll get back to you quickly with first concrete ideas.", ctCopied:"Copied", ctMailK:"Contact me by email", 
+  ctTitle:"Let’s Work<br>Together", ctWrite:"Write a message", ctSubject:"Getting in touch", ctFastT:"Reply within 48 hours", ctFast:"A project, an assignment or a simple question? Let’s talk about what we could build.", ctCopied:"Copied", ctMailK:"Contact me by email", 
   
   nfTitle:"This page doesn’t exist", nfLink:"Back to home"
 }};
 
 /* ============ CONTENUS ============ */
-var TAGS=["UX","UI","Branding"];
 
 var EXPERTISES=[
   {ico:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/>', title:{fr:"UI Design",en:"UI Design"},
@@ -804,22 +803,18 @@ var EXPERTISES=[
 ];
 
 var STEPS=[
-  {title:{fr:"Comprendre",en:"Discover"},tag:{fr:"Immersion et cadrage",en:"Immersion and scoping"},
+  {title:{fr:"Cadrage",en:"Scoping"},
    text:{fr:"Définition des objectifs, des cibles et du positionnement lors d’un atelier de cadrage. Analyse concurrentielle et audit des supports existants afin d’identifier les enjeux et de définir les priorités du projet.",
-         en:"Definition of goals, audiences and positioning during a scoping workshop. Competitive analysis and audit of existing assets to identify the challenges and set the project priorities."},
-   outs:{fr:["Brief créatif","Benchmark concurrentiel","Audit de l’existant","Personas"],en:["Creative brief","Competitive benchmark","Brand & UX audit","Personas"]}},
-  {title:{fr:"Structurer",en:"Define"},tag:{fr:"Stratégie et architecture",en:"Strategy and structure"},
+         en:"Definition of goals, audiences and positioning during a scoping workshop. Competitive analysis and audit of existing assets to identify the challenges and set the project priorities."}},
+  {title:{fr:"Stratégie",en:"Strategy"},
    text:{fr:"Définition de la plateforme de marque et des messages clés, puis élaboration de l’architecture des contenus et des parcours utilisateurs. Conception des zonings et wireframes pour structurer les supports et valider les fondations du projet avant la création.",
-         en:"Definition of the brand platform and key messages, then development of the content architecture and user journeys. Design of zoning and wireframes to structure every touchpoint and validate the project foundations before creation."},
-   outs:{fr:["Plateforme de marque","Arborescence","User flows","Wireframes"],en:["Brand platform","Site map","User flows","Wireframes"]}},
-  {title:{fr:"Concevoir",en:"Design"},tag:{fr:"Création et itérations",en:"Creation and iteration"},
+         en:"Definition of the brand platform and key messages, then development of the content architecture and user journeys. Design of zoning and wireframes to structure every touchpoint and validate the project foundations before creation."}},
+  {title:{fr:"Création",en:"Creation"},
    text:{fr:"Exploration de plusieurs pistes créatives et définition d’une direction artistique. Déclinaison de la piste retenue en identité visuelle, maquettes desktop et mobile, puis réalisation d’un prototype interactif soumis à des tests utilisateurs.",
-         en:"Exploration of several creative routes and definition of an art direction. The chosen route is rolled out into a visual identity and desktop and mobile mock-ups, followed by an interactive prototype put through user testing."},
-   outs:{fr:["Moodboard","Identité visuelle","Maquettes UI","Prototype interactif"],en:["Moodboard","Visual identity","UI mock-ups","Interactive prototype"]}},
-  {title:{fr:"Livrer",en:"Deliver"},tag:{fr:"Déploiement et transmission",en:"Roll-out and handover"},
+         en:"Exploration of several creative routes and definition of an art direction. The chosen route is rolled out into a visual identity and desktop and mobile mock-ups, followed by an interactive prototype put through user testing."}},
+  {title:{fr:"Livraison",en:"Delivery"},
    text:{fr:"Finalisation de la charte graphique, du design system et des fichiers sources prêts à l’emploi. Accompagnement de la production et de l’intégration jusqu’à la mise en ligne, suivi d’un contrôle qualité final.",
-         en:"Finalisation of the brand guidelines, design system and ready-to-use source files. Support through production and development up to launch, followed by a final quality check."},
-   outs:{fr:["Charte graphique","Design system","Kit de déclinaisons","Handoff développeur"],en:["Brand guidelines","Design system","Asset kit","Developer handoff"]}}
+         en:"Finalisation of the brand guidelines, design system and ready-to-use source files. Support through production and development up to launch, followed by a final quality check."}}
 ];
 
 var CAREER=[
@@ -1008,85 +1003,80 @@ function timeline(items){
     </li>`).join("")}</ol>`;
 }
 function methodBlock(){
-  var chev='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
-  return `<section class="wrap section home-method"><div class="method">
+  return `<section class="wrap section home-method"><div class="method"><div class="ap-stage">
     <div class="sec-head" data-reveal><h2 class="sec-title">${t("methodTitle")}</h2></div>
-    <ol class="ap-list">${STEPS.map((s,i)=>`
-      <li class="ap-row" data-reveal>
+    <div class="ap-win" data-reveal><div class="ap-track"><ol class="ap-list">${STEPS.map((s,i)=>`
+      <li class="ap-row">
         <div class="ap-head">
-          <p class="ap-count">${t("stepOf")(i+1,STEPS.length)}</p>
+          <p class="ap-count">${t("stepN")(i+1)}<span class="sr"> / ${STEPS.length}</span></p>
           <h3 class="ap-h">${L(s.title)}</h3>
-          <p class="ap-tag">${L(s.tag)}</p>
-          <button class="ap-toggle" type="button" aria-expanded="false" aria-controls="ap-p${i+1}"><span class="ul">${t("apMore")}</span>${chev}</button>
         </div>
-        <div class="ap-body" id="ap-p${i+1}"><div class="ap-inner">
-          <p class="ap-tag ap-tag-m">${L(s.tag)}</p>
-          <p class="ap-text">${L(s.text)}</p>
-        </div></div>
-      </li>`).join("")}</ol>
-    <div class="ap-cta" data-reveal><a class="btn btn-ink fill" href="${u('/contact/')}">${t("stpDone")}</a></div>
-  </div></section>`;
+        <div class="ap-body"><p class="ap-text">${L(s.text)}</p></div>
+      </li>`).join("")}</ol></div></div>
+    <div class="ap-cta"><a class="btn btn-ink fill" href="${u('/contact/')}">${t("stpDone")}</a></div>
+  </div></div></section>`;
 }
+/* Mon approche : la section se fige à l'écran, et chaque cran de défilement fait passer à l'étape suivante.
+   L'étape en cours ressort, les suivantes s'éclaircissent et rétrécissent un peu plus à chaque rang.
+   Molette / pavé : une étape par geste. Tactile, clavier, barre : on se cale sur l'étape la plus proche à l'arrêt. */
+var apOff=null;
 function initApproach(root){
-  root.querySelectorAll(".ap-toggle").forEach(function(b){
-    b.addEventListener("click",function(){var row=b.closest(".ap-row"),open=!row.classList.contains("open");
-      row.classList.toggle("open",open);b.setAttribute("aria-expanded",open);b.querySelector(".ul").textContent=open?t("apLess"):t("apMore")});
-  });
+  if(apOff){apOff();apOff=null}
+  var list=root.querySelector(".ap-list");if(!list)return;
+  var rows=[].slice.call(list.querySelectorAll(".ap-row")),raf=0,cur=-1;
+  list.classList.add("ap-js");
+  function upd(){raf=0;var line=innerHeight*.5,a=0;
+    rows.forEach(function(r,i){if(r.getBoundingClientRect().top<line)a=i});
+    if(a===cur)return;cur=a;
+    rows.forEach(function(r,i){var d=i-a;r.dataset.lv=d===0?"0":d>0?String(Math.min(d,3)):"p"+Math.min(-d,3);r.classList.toggle("is-cur",d===0)})}
+  function on(){if(!raf)raf=requestAnimationFrame(upd)}
+  addEventListener("scroll",on,{passive:true});addEventListener("resize",on);upd();
+  apOff=function(){removeEventListener("scroll",on);removeEventListener("resize",on)};
 }
-function stepPane(i){var s=STEPS[i];
-  return `<div class="stp-main"><p class="stp-count">${t("stepOf")(i+1,STEPS.length)}</p>
-    <h3 class="stp-h">${L(s.title)}<span class="stp-tag">${L(s.tag)}</span></h3>
-    <p class="stp-text">${L(s.text)}</p></div>
-    <div class="stp-outs"><h4 class="stp-sub">${t("stepOut")}</h4><ul class="badges">${L(s.outs).map(x=>`<li class="badge">${x}</li>`).join("")}</ul></div>`}
-/* ===== Stepper (React Bits) — porté en JS natif =====
-   indicator bars · transition fade · width 760 · frame false · linear ; boutons et carte aux couleurs du site */
-function initStepper(root){
-  root.querySelectorAll(".stp").forEach(function(st){
-    var bars=[].slice.call(st.querySelectorAll(".stp-bar")),vp=st.querySelector(".stp-viewport"),back=st.querySelector(".stp-back"),next=st.querySelector(".stp-next"),nl=st.querySelector(".stp-next-l");
-    var n=STEPS.length,cur=1,reached=1,pane=null;
-    var SPRING=CSS.supports&&CSS.supports("transition-timing-function","linear(0, 1)")?"linear(0, 0.0603, 0.2033, 0.3821, 0.5633, 0.7258, 0.8584, 0.9574, 1.0242, 1.0634, 1.0809, 1.0828, 1.0747, 1.0613, 1.046, 1.0313, 1.0186, 1.0085, 1.0012, 0.9965, 0.994, 0.9931, 0.9933, 0.9941, 0.9953, 0.9966, 0.9978, 0.9988, 1)":"cubic-bezier(0.34, 1.4, 0.64, 1)";
-    function paint(){
-      bars.forEach(function(b,k){var num=k+1,status=num<cur?"complete":num===cur?"active":"upcoming";b.dataset.status=status;
-        b.setAttribute("aria-selected",num===cur);b.toggleAttribute("aria-current",num===cur);b.disabled=num===cur||num>reached;});
-      back.toggleAttribute("data-hidden",cur<=1);nl.textContent=cur===n?t("stpDone"):t("stpNext");
-    }
-    function render(num,animate){
-      var from=vp.offsetHeight,old=pane;
-      pane=document.createElement("div");pane.className="stp-pane";pane.tabIndex=-1;pane.innerHTML=stepPane(num-1);
-      if(old&&animate&&!reduce&&vp.animate){old.classList.add("leaving");old.setAttribute("aria-hidden","true");vp.appendChild(pane);
-        var to=pane.offsetHeight;
-        if(Math.abs(from-to)>.5)vp.animate([{height:from+"px"},{height:to+"px"}],{duration:560,easing:SPRING});
-        pane.animate([{opacity:0},{opacity:0,offset:.25},{opacity:1}],{duration:420,easing:"ease-out"});
-        old.animate([{opacity:1},{opacity:0}],{duration:140,easing:"cubic-bezier(.2,0,.4,1)",fill:"forwards"}).onfinish=()=>old.remove();
-      }else{if(old)old.remove();vp.appendChild(pane)}
-    }
-    function go(num){
-      if(num>n){go(u("/contact/"));return}
-      num=Math.max(1,Math.min(n,num));if(num===cur)return;
-      var focusIn=st.contains(document.activeElement)&&document.activeElement.closest(".stp-pane");
-      cur=num;if(cur>reached)reached=cur;paint();render(cur,true);if(focusIn)pane.focus({preventScroll:true});
-    }
-    bars.forEach(b=>b.addEventListener("click",()=>go(+b.dataset.n)));
-    /* sur mobile, si le haut du stepper est sorti de l'écran, on le ramène pour voir les étapes */
-    function keepInView(){var r=st.getBoundingClientRect(),hh=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--head-h"))||90;if(r.top<hh)window.scrollBy({top:r.top-hh-12,behavior:reduce?"auto":"smooth"})}
-    back.addEventListener("click",()=>{go(cur-1);keepInView()});next.addEventListener("click",()=>{if(cur<n){go(cur+1);keepInView()}else go(cur+1)});
-    /* glisser à gauche / droite sur le contenu (mobile) */
-    var sx=0,sy=0;vp.addEventListener("touchstart",e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
-    vp.addEventListener("touchend",e=>{var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.3){if(dx<0){if(cur<n)go(cur+1)}else go(cur-1)}});
-    /* défilement automatique : pause tant que la souris est sur la section, reprise à la sortie */
-    var DUR=6500,el=0,last=performance.now(),hover=false,visible=false,sec=st.closest(".section")||st;
-    function fill(k){var f=bars[cur-1]&&bars[cur-1].querySelector(".stp-bar-fill");if(f){f.style.transition="none";f.style.transform="scaleX("+k+")"}}
-    function clearFill(){bars.forEach(b=>{var f=b.querySelector(".stp-bar-fill");f.style.transition="";f.style.transform=""})}
-    var go0=go;go=function(num){clearFill();el=0;go0(num)};
-    var auto=!reduce;
-    function tick(now){if(!st.isConnected)return;var dt=now-last;last=now;
-      if(auto&&visible&&!hover){el+=dt;fill(Math.min(1,el/DUR));if(el>=DUR){var nx=cur<n?cur+1:1;if(nx===1){cur=0}go(nx)}}
-      requestAnimationFrame(tick)}
-    sec.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse")hover=true});
-    sec.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse")hover=false});
-    new IntersectionObserver(es=>{visible=es[0].isIntersecting},{threshold:.3}).observe(st);
-    paint();render(1,false);if(auto)requestAnimationFrame(tick);
-  });
+/* Titres de page : aussi grands que possible dans la largeur disponible (marges comprises),
+   sans dépasser la taille de la maquette (200 px accueil, 150 px autres pages) */
+function fitTitles(root){
+  (root||document).querySelectorAll(".ph-title.ph-xl").forEach(function(h){
+    var max=h.classList.contains("ph-xl")?200:150,ps=getComputedStyle(h.parentNode),box=h.parentNode.clientWidth-parseFloat(ps.paddingLeft)-parseFloat(ps.paddingRight);if(!(box>0))return;
+    h.style.fontSize="100px";h.style.width="max-content";var w=h.getBoundingClientRect().width;h.style.width="";
+    if(w)h.style.fontSize=Math.min(max,Math.floor(100*box/w*.99*10)/10)+"px";
+    h.parentNode.classList.toggle("ph-fill",100*box/w*.99<max)});
+}
+addEventListener("resize",function(){fitTitles()});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){fitTitles()});
+/* Cards : en arrivant à l'écran, elles montent doucement à leur place, comme si elles flottaient (suivi fluide du défilement) */
+var floatOff=null;
+function initFloat(root){
+  if(floatOff){floatOff();floatOff=null}
+  if(reduce)return;
+  var small=matchMedia("(max-width:1099px), (pointer:coarse)").matches,
+      k1=small?.5:1,lerp=small?.2:.12,useScale=!small;
+  var els=[].slice.call(root.querySelectorAll(".feat-item .proj, .feat-cta .cta-card, .proj-list>li>.proj, .mc, .ct-tile, .chapter .tile")).map(function(el){
+    var sib=[].slice.call(el.parentNode.parentNode.children),k=Math.max(0,sib.indexOf(el.parentNode))%3;
+    if(el.classList.contains("tile")||el.classList.contains("mc")||el.classList.contains("ct-tile"))k=[].slice.call(el.parentNode.children).indexOf(el)%3;
+    return {el:el,y:0,s:1,top:0,h:0,amp:[56,84,70][k]*k1,list:el.closest(".proj-list")}});
+  if(!els.length)return;
+  var raf=0,vh=innerHeight;
+  /* positions mesurées hors défilement (sans le décalage en cours) */
+  function measure(){vh=innerHeight;var sy=scrollY;
+    els.forEach(function(o){var r=o.el.getBoundingClientRect();o.top=r.top+sy-o.y;o.h=r.height})}
+  function frame(){raf=0;var sy=scrollY,moving=false;
+    els.forEach(function(o){var el=o.el;if(!el.isConnected)return;
+      if(o.list&&o.list.classList.contains("is-list")){if(o.y){o.y=0;o.s=1;el.style.translate="";el.style.scale=""}return}
+      var t=o.top-sy;if(t>vh+150||t+o.h<-150)return;
+      var p=Math.max(0,Math.min(1,(vh-t)/(vh*.4))),e=1-Math.pow(1-p,3),ty=(1-e)*o.amp,ts=useScale?.96+.04*e:1;
+      o.y+=(ty-o.y)*lerp;o.s+=(ts-o.s)*lerp;
+      if(Math.abs(ty-o.y)>.1||Math.abs(ts-o.s)>.0005)moving=true;else{o.y=ty;o.s=ts}
+      el.style.translate="0 "+o.y.toFixed(1)+"px";if(useScale)el.style.scale=o.s.toFixed(4)});
+    if(moving)raf=requestAnimationFrame(frame)}
+  function kick(){if(!raf)raf=requestAnimationFrame(frame)}
+  function remeasure(){measure();kick()}
+  addEventListener("scroll",kick,{passive:true});addEventListener("resize",remeasure);
+  var ro=window.ResizeObserver?new ResizeObserver(remeasure):null;if(ro)ro.observe(document.body);
+  measure();
+  els.forEach(function(o){if(o.top-scrollY>vh){o.y=o.amp;o.s=useScale?.96:1;o.el.style.translate="0 "+o.amp+"px";if(useScale)o.el.style.scale=".96"}});
+  kick();
+  floatOff=function(){removeEventListener("scroll",kick);removeEventListener("resize",remeasure);if(ro)ro.disconnect();if(raf)cancelAnimationFrame(raf)};
 }
 
 /* ============ PAGES ============ */
@@ -1096,13 +1086,13 @@ function pageHome(){
   var tools=TOOLS.map(x=>`<li>${x}</li>`).join("");
   return `
   <section class="hero wrap">
-    <p class="status"><span class="dot" aria-hidden="true"></span>${t("status")}</p>
-    <h1><span class="sr">CD Pixel Studio, </span><span class="line"><span>${t("heroL1")}</span></span><span class="line"><span>${t("heroL2")}</span></span></h1>
-    <p class="hero-lead">${t("heroP")}</p>
-    <div class="btn-row">
-      <a class="btn btn-ink fill" href="${u('/projets/')}">${t("ctaProjects")}</a>
-      <a class="btn btn-outline fill" href="${u('/contact/')}">${t("footBtn")}</a>
+    <div class="ph-row">
+      <h1 class="ph-title ph-xl"><span class="sr">CD Pixel Studio, </span><span class="line"><span>${t("heroL1")}</span></span><span class="line"><span>${t("heroL2")}</span></span></h1>
+      <div class="btn-row">
+        <a class="btn btn-ink fill" href="${u('/projets/')}">${t("heroCta")}</a>
+      </div>
     </div>
+    <p class="hero-lead">${t("heroP")}</p>
   </section>
 
 
@@ -1140,17 +1130,10 @@ var VIEW_ICON={grid:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
 /* extrait de la description (coupé à 2 lignes en vue liste) */
 function excerpt(p){var d=p.description&&L(p.description);if(!d)return "";return (Array.isArray(d)?d:[d]).join(" ")}
 /* libellés longs dans le filtre (les badges gardent « UX » et « UI ») */
-var FILTER_LABEL={UX:"UX Design",UI:"UI Design"};
 function pageProjects(){
-  return `<section class="page-head wrap" data-reveal><h1>${t("tProjects")}</h1></section>
+  return `<section class="page-head wrap" data-reveal><div class="ph-row"><h1 class="ph-title">${t("tProjects")}</h1>
+      <div class="ph-tools"><span class="ph-count">${t("nProjects")(PROJECTS.length)}</span><button class="vb" type="button" aria-pressed="false"><span class="lr" aria-hidden="true"></span><span class="sr vb-sr"></span></button></div></div></section>
   <section class="wrap">
-    <div class="filters" data-reveal>
-      ${glideSelectHTML([["",t("filterAll")]].concat(TAGS.map(x=>[x,FILTER_LABEL[x]||x])).map(x=>({value:x[0],label:x[1],tag:t("nProjects")(x[0]?PROJECTS.filter(p=>p.tags.indexOf(x[0])>-1).length:PROJECTS.length)})),t("filterAria"))}
-      <div class="filters-end">
-        <span class="count sr" aria-live="polite">${t("nProjects")(PROJECTS.length)}</span>
-        <button class="vb" type="button" aria-pressed="false"><span class="lr" aria-hidden="true"></span><span class="sr vb-sr"></span></button>
-      </div>
-    </div>
     <ul class="proj-list">${PROJECTS.map(p=>`
       <li data-tags="${p.tags.join(" ")}" data-reveal>
         <a class="proj" href="${u('/projets/'+p.slug+'/')}">${cover(p)}
@@ -1224,10 +1207,9 @@ function hobbiesBlock(){
 function pageAbout(){
   return `
   <section class="about-hero wrap">
-    <div data-reveal>
-      <h1>${t("aboutHi")}</h1>
-      <p class="lead">${t("aboutLead")}</p>
-      <div class="btn-row"><a class="btn btn-ink fill" href="${u('/contact/')}">${t("footBtn")}</a></div>
+    <div class="ph-row" data-reveal>
+      <h1 class="ph-title">${t("aboutHi")}</h1>
+      <button class="btn btn-ink fill" type="button" data-scroll="parcours">${t("aboutCv")}</button>
     </div>
   </section>
 
@@ -1252,7 +1234,7 @@ function pageAbout(){
       </li>`).join("")}</ul>
   </section>
 
-  <section class="section wrap cv" aria-labelledby="cv-t">
+  <section class="section wrap cv" id="parcours" aria-labelledby="cv-t">
     <div class="cv-side" data-reveal><h2 class="sec-title" id="cv-t">${t("cvTitle")}</h2><p class="sec-lead">${t("cvLead")}</p></div>
     <div class="cv-col">
       <div><h3 class="cv-sub">${t("expSub")}</h3>${timeline(CAREER)}</div>
@@ -1271,7 +1253,7 @@ function pageContact(){
       <span class="ct-ico ct-ico-o" aria-hidden="true">${mark}</span>${arr}
       <span class="ct-soc-txt"><span class="ct-soc-n">${name}</span></span>${ext?`<span class="sr">${t("newTab")}</span>`:""}
     </a>`};
-  return `<section class="ct-hero wrap" data-reveal><h1>${t("ctTitle")}</h1><p class="ct-lead">${t("ctLead")}</p></section>
+  return `<section class="ct-hero wrap" data-reveal><h1 class="ph-title">${t("ctTitle")}</h1></section>
   <section class="ct-bento wrap">
     <div class="ct-tile ct-mail card" data-reveal>
       <div class="ct-tile-top"><span class="ct-ico" aria-hidden="true">${mail}</span><h2 class="ct-k">${t("ctMailK")}</h2></div>
@@ -1375,7 +1357,7 @@ function flipCards(root){
 
 /* ===== Logos (LogoLoop, React Bits) — porté en JS natif =====
    Pour mettre les vrais logos : renseigner src:"data:image/..." ou une URL ; sans src, le nom s'affiche en texte. */
-var LOGOS=[{"name": "Groupe APB", "src": "/images/logos/groupe-apb.png?v=487e8c86", "h": 33}, {"name": "Alan Allman Associates", "src": "/images/logos/alan-allman-associates.png?v=b451b331", "h": 42}, {"name": "GRPF", "src": "/images/logos/grpf.png?v=f5273b95", "h": 30}, {"name": "ITED", "src": "/images/logos/ited.png?v=42644b75", "h": 30}, {"name": "Groupe APB Pro", "src": "/images/logos/groupe-apb-pro.png?v=75e4b289", "h": 35}, {"name": "2M Energie", "src": "/images/logos/2m-energie.png?v=0a0dc06c", "h": 42}, {"name": "NYRO", "src": "/images/logos/nyro.png?v=19e4be0f", "h": 35}];
+var LOGOS=[{"name": "Groupe APB", "src": "/images/logos/groupe-apb.png?v=487e8c86", "h": 33}, {"name": "Alan Allman Associates", "src": "/images/logos/alan-allman-associates.png?v=b451b331", "h": 42}, {"name": "GRPF", "src": "/images/logos/grpf.png?v=f5273b95", "h": 30}, {"name": "ITED", "src": "/images/logos/ited.png?v=42644b75", "h": 30}, {"name": "2M Energie", "src": "/images/logos/2m-energie.png?v=0a0dc06c", "h": 42}, {"name": "NYRO", "src": "/images/logos/nyro.png?v=19e4be0f", "h": 35}];
 var LL={speed:40,hoverSpeed:12,logoHeight:30,gap:88};
 function logoLoop(){
   var item=l=>`<li class="ll-item">${l.src?`<img src="${l.src}" alt="${esc(l.name)}" draggable="false" style="height:${l.h||LL.logoHeight}px">`:`<span class="ll-word">${esc(l.name)}</span>`}</li>`;
@@ -1435,6 +1417,18 @@ function layoutMk(root){
 window.addEventListener("resize",function(){layoutMk(app)});
 /* recadrage aussi quand un cadre change de taille sans redimensionner la fenêtre (changement d'affichage, chargement des polices) */
 var mkRO="ResizeObserver" in window?new ResizeObserver(function(es){es.forEach(function(e){layoutMk(e.target.parentNode||app)})}):null;
+/* Mentions légales : le minimum pour un portfolio personnel, édité à titre non professionnel (LCEN) */
+var LEGAL={
+  fr:[["Éditeur du site","<p>Ce site est un portfolio personnel, édité à titre non professionnel par une personne physique.</p><p>Conformément à la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique (LCEN), l’éditrice a choisi de préserver son anonymat. Ses informations d’identification ont été communiquées à l’hébergeur du site.</p>"],
+      ["Contact","<p>"+CONTACT_EMAIL+"</p>"],
+      ["Hébergement","<p>GitHub, Inc. (GitHub Pages)<br>88 Colin P. Kelly Jr. Street<br>San Francisco, CA 94107, États-Unis<br>Téléphone +1 877 448 4820<br>github.com</p>"]],
+  en:[["Publisher","<p>This website is a personal portfolio, published on a non-professional basis by a private individual.</p><p>In accordance with French law n° 2004-575 of 21 June 2004 on confidence in the digital economy (LCEN), the publisher has chosen to remain anonymous. Her identification details have been provided to the website’s host.</p>"],
+      ["Contact","<p>"+CONTACT_EMAIL+"</p>"],
+      ["Hosting","<p>GitHub, Inc. (GitHub Pages)<br>88 Colin P. Kelly Jr. Street<br>San Francisco, CA 94107, United States<br>Phone +1 877 448 4820<br>github.com</p>"]]};
+function pageLegal(){
+  return `<section class="page-head wrap" data-reveal><div class="ph-row"><h1 class="ph-title">${t("tLegal")}</h1></div></section>
+  <section class="wrap legal" data-reveal>${LEGAL[LANG].map(x=>`<div class="legal-row"><h2>${x[0]}</h2><div class="legal-txt">${x[1]}</div></div>`).join("")}</section>`;
+}
 function pageNotFound(){return `<section class="notfound wrap"><h1>${t("nfTitle")}</h1><p><a class="ul" href="${u('/')}">${t("nfLink")}</a></p></section>`}
 
 /* Libellé EN/FR : l'ancienne langue monte et sort, la nouvelle arrive par le bas */
@@ -1451,6 +1445,7 @@ function rollLabel(el,txt){
 function applyStatic(){
   document.documentElement.lang=LANG;
   document.querySelectorAll("[data-i18n]").forEach(el=>{el.textContent=t(el.getAttribute("data-i18n"))});
+  document.querySelectorAll(".js-year").forEach(el=>{el.textContent=String(new Date().getFullYear())});
   document.querySelectorAll("[data-i18n-aria]").forEach(el=>{el.setAttribute("aria-label",t(el.getAttribute("data-i18n-aria")))});
   document.querySelectorAll("[data-path]").forEach(el=>{el.setAttribute("href",u(el.getAttribute("data-path")))});
   document.querySelectorAll(".js-behance").forEach(a=>{if(BEHANCE_URL)a.href=BEHANCE_URL});
@@ -1511,7 +1506,7 @@ function initPage(){
   layoutMk(app);requestAnimationFrame(function(){layoutMk(app)});setTimeout(function(){layoutMk(app)},400);
   if(mkRO){mkRO.disconnect();app.querySelectorAll(".is-mk").forEach(function(c){mkRO.observe(c)})}
   initContact(app);flipCards(app);initLogoLoop(app);
-  initStepper(app);initApproach(app);
+  fitTitles(app);initApproach(app);initFloat(app);
   initBounce(app);
   initStack(app);
   matchBg(app.querySelectorAll(".proj-list .proj-cover img"));
@@ -1519,11 +1514,6 @@ function initPage(){
   initTextLoops(app);
   /* carte CTA à la même hauteur que les cartes projets */
   sizeCta();
-  /* filtres page Projets : segment « rubber » */
-  var seg=app.querySelector(".rseg"),segCtl=null,gsCtl=null;
-  if(seg)segCtl=rubberSegment(seg,function(f,i){applyFilter(f);if(gsCtl)gsCtl.set(i)});
-  var gs=app.querySelector(".gsel");
-  if(gs)gsCtl=glideSelect(gs,function(f,i){applyFilter(f);if(segCtl)segCtl.set(i)});
   /* affichage en grille ou en liste : un seul bouton qui propose l'autre affichage, avec le libellé qui défile comme « Menu » */
   var vb=app.querySelector(".vb"),plist=app.querySelector(".proj-list");
   if(vb&&plist){
@@ -1547,19 +1537,7 @@ function initPage(){
     setView(v0==="list"?"list":"grid",false);
     vb.addEventListener("click",function(){setView(cur==="grid"?"list":"grid",true)});
   }
-  function applyFilter(f){
-    var n=0;
-    app.querySelectorAll(".proj-list>li").forEach(function(li){
-      var ok=!f||li.getAttribute("data-tags").split(" ").indexOf(f)>-1;
-      li.hidden=!ok;
-      if(ok){
-        li.style.setProperty("--d",n);n++;
-        if(!reduce){li.style.transition="none";li.classList.remove("in");void li.offsetWidth;li.style.transition="";requestAnimationFrame(function(){requestAnimationFrame(function(){li.classList.add("in")})})}
-        else li.classList.add("in");
-      }
-    });
-    app.querySelector(".count").textContent=t("nProjects")(n);
-  }
+
   onScroll();
 }
 
@@ -1738,7 +1716,7 @@ function skewedCarousel(list,title){
     <div class="skc" role="region" aria-label="${t("carAria")}">
       <div class="skc-track"><div class="skc-set">${list.map(p=>slide(p)).join("")}</div></div>
     </div>
-    <div class="skc-all" data-reveal><a class="btn btn-outline fill" href="${u('/projets/')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>${t("backProjects")}</a></div>
+    <div class="skc-all" data-reveal><a class="btn btn-ink fill" href="${u('/projets/')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>${t("backProjects")}</a></div>
   </section>`;
 }
 /* fond de carte = couleur du bord de l'image (images en « contain »), pour un logo sans bandeau */
@@ -1792,161 +1770,7 @@ function initSkewed(root){
   window.addEventListener("resize",function rs(){if(!el.isConnected){window.removeEventListener("resize",rs);return}size()});
 }
 
-/* ===== GlideSelect (React Bits) — porté en JS natif, filtre des projets sur mobile ===== */
-function glideSelectHTML(opts,label){
-  var chev='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
-  var tick='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-  return `<div class="gsel">
-    <button class="gsel-trigger" type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="gsel-list" aria-label="${esc(label)}"><span class="gsel-label">${esc(opts[0].label)}</span><span class="gsel-end"><span class="gsel-cnt" aria-hidden="true">${esc(opts[0].tag)}</span><span class="gsel-chev">${chev}</span></span></button>
-    <div class="gsel-menu" data-state="closed" data-side="bottom" hidden>
-      <div class="gsel-list" id="gsel-list" role="listbox" aria-label="${esc(label)}"><span class="gsel-pill" aria-hidden="true"></span>
-        ${opts.map((o,i)=>`<div class="gsel-opt" role="option" id="gsel-${i}" data-index="${i}" data-value="${esc(o.value)}" aria-selected="${i===0}"><span class="gsel-name">${esc(o.label)}</span><span class="gsel-tag">${esc(o.tag)}</span><span class="gsel-check">${tick}</span></div>`).join("")}
-      </div>
-    </div>
-  </div>`;
-}
-function glideSelect(root,onChange){
-  var trig=root.querySelector(".gsel-trigger"),menu=root.querySelector(".gsel-menu"),list=root.querySelector(".gsel-list"),pill=root.querySelector(".gsel-pill"),lab=root.querySelector(".gsel-label");
-  var opts=[].slice.call(root.querySelectorAll(".gsel-opt")),n=opts.length,sel=0,active=null,isOpen=false,timer=0,scrub=null,instant=false;
-  var POP=180,POPOUT=320,GAP=2;
-  var step=()=>opts[0].offsetHeight+GAP;
-  function paint(){
-    opts.forEach((o,i)=>{o.toggleAttribute("data-active",i===active);o.setAttribute("aria-selected",i===sel)});
-    list.toggleAttribute("data-live",active!==null);
-    if(active===null){pill.style.opacity="0";trig.removeAttribute("aria-activedescendant");return}
-    var jump=instant||pill.style.opacity!=="1";
-    pill.style.transitionDuration=jump?"0ms, 150ms":"";
-    pill.style.transform="translateY("+active*step()+"px)";pill.style.opacity="1";instant=false;
-    trig.setAttribute("aria-activedescendant","gsel-"+active);
-  }
-  function setActive(i){active=i;paint()}
-  function open(viaKey){
-    clearTimeout(timer);menu.hidden=false;isOpen=true;trig.setAttribute("aria-expanded","true");
-    var r=root.getBoundingClientRect(),need=menu.offsetHeight+8;
-    menu.dataset.side=r.bottom+need>innerHeight&&r.top-need>0?"top":"bottom";
-    menu.style.transitionDuration="";menu.dataset.state="closed";void menu.offsetHeight;menu.dataset.state="open";
-    pill.style.transition="none";pill.style.opacity="0";pill.style.transform="translateY("+sel*step()+"px)";void pill.offsetHeight;pill.style.transition="";
-    instant=true;setActive(sel);
-  }
-  function close(inst){
-    if(!isOpen)return;isOpen=false;trig.setAttribute("aria-expanded","false");clearTimeout(timer);
-    if(inst){active=null;paint();menu.dataset.state="closed";menu.hidden=true;return}
-    /* la bulle reste en place pendant le fondu de fermeture, pour éviter tout clignotement */
-    menu.dataset.state="closed";timer=setTimeout(()=>{menu.hidden=true;active=null;paint()},POPOUT+60);
-  }
-  var cnt=root.querySelector(".gsel-cnt");
-  /* libellé : largeur fixe (celle du filtre le plus long) et changement qui défile comme « Menu » ou « EN » */
-  (function(){var m=document.createElement("span");m.className="gsel-label";m.style.cssText="position:absolute;visibility:hidden;white-space:nowrap";trig.appendChild(m);
-    var w=0;opts.forEach(o=>{m.textContent=o.querySelector(".gsel-name").textContent;w=Math.max(w,m.getBoundingClientRect().width)});m.remove();
-    if(w)lab.style.width=Math.ceil(w)+"px";rollLabel(lab,lab.textContent);
-    if(cnt){rollLabel(cnt,cnt.textContent)}})();
-  function setSel(i){sel=i;rollLabel(lab,opts[i].querySelector(".gsel-name").textContent);if(cnt)rollLabel(cnt,opts[i].querySelector(".gsel-tag").textContent);paint()}
-  function pick(i,viaKey){
-    if(i==null){close(true);return}
-    if(i!==sel){setSel(i);onChange(opts[i].dataset.value,i)}
-    /* au toucher : la bulle noire glisse d'abord sur le choix, puis le menu se referme en douceur */
-    if(viaKey){close(false);trig.focus({preventScroll:true});return}
-    setActive(i);clearTimeout(timer);timer=setTimeout(function(){close(false);trig.focus({preventScroll:true})},240);
-  }
-  var lastPD=0;
-  trig.addEventListener("pointerdown",function(e){if(e.button!==0)return;lastPD=Date.now();e.preventDefault();trig.focus({preventScroll:true});isOpen?close(false):open(false)});
-  trig.addEventListener("click",function(e){if(Date.now()-lastPD<800)return;isOpen?close(false):open(true)});
-  trig.addEventListener("keydown",function(e){var k=e.key,cur=active==null?sel:active;
-    if(!isOpen){if(k==="Enter"||k===" "||k==="ArrowDown"||k==="ArrowUp"){e.preventDefault();open(true)}return}
-    var go=i=>{e.preventDefault();instant=true;setActive(Math.min(n-1,Math.max(0,i)))};
-    if(k==="ArrowDown"||k==="ArrowUp")go(cur+(k==="ArrowDown"?1:-1));
-    else if(k==="Home"||k==="End")go(k==="Home"?0:n-1);
-    else if(k==="Enter"||k===" "){e.preventDefault();pick(cur,true)}
-    else if(k==="Escape"||k==="Tab"){if(k==="Escape")e.preventDefault();close(true)}
-  });
-  /* fermeture au toucher/clic en dehors — pas au scroll, pour pouvoir parcourir la liste ouverte */
-  window.addEventListener("click",function od(e){if(!root.isConnected){window.removeEventListener("click",od,true);return}if(isOpen&&!root.contains(e.target)){e.preventDefault();e.stopImmediatePropagation();close(false)}},true);
-  document.addEventListener("keydown",function ok(e){if(!root.isConnected){document.removeEventListener("keydown",ok);return}if(isOpen&&e.key==="Escape")close(true)});
-  var rowAt=y=>{if(!scrub)return null;var i=Math.floor((y-scrub.top)/step());return i>=0&&i<n?i:null};
-  /* souris : glisser-relâcher ; tactile : un simple toucher choisit, un glissement fait défiler la page sans fermer */
-  list.addEventListener("pointerdown",function(e){if(scrub)return;var touch=e.pointerType!=="mouse";
-    if(!touch){try{list.setPointerCapture(e.pointerId)}catch(_){}}
-    scrub={id:e.pointerId,top:list.getBoundingClientRect().top,touch:touch,y0:e.clientY,moved:false};if(!touch){instant=true;setActive(rowAt(e.clientY))}});
-  list.addEventListener("pointermove",function(e){if(!scrub||scrub.id!==e.pointerId)return;
-    if(scrub.touch){if(Math.abs(e.clientY-scrub.y0)>8){scrub.moved=true;setActive(sel)}return}
-    var i=rowAt(e.clientY);if(i!==active)setActive(i)});
-  /* le menu se ferme au relâchement : on avale le clic « fantôme » qui suit pour qu'il n'ouvre pas la carte projet située dessous */
-  function swallow(){var t0=Date.now();function h(ev){window.removeEventListener("click",h,true);if(Date.now()-t0<600){ev.preventDefault();ev.stopImmediatePropagation()}}window.addEventListener("click",h,true);setTimeout(()=>window.removeEventListener("click",h,true),650)}
-  function up(e){if(!scrub||scrub.id!==e.pointerId)return;var s=scrub;scrub=null;if(s.touch&&(s.moved||e.type!=="pointerup")){setActive(sel);return}
-    s.top=list.getBoundingClientRect().top;scrub=s;var i=e.type==="pointerup"?rowAt(e.clientY):null;scrub=null;if(i===null)return;swallow();
-    if(s.touch&&!reduce){instant=false;setActive(i);setTimeout(()=>pick(i,false),380)}else pick(i,false)}
-  list.addEventListener("pointerup",up);list.addEventListener("pointercancel",up);list.addEventListener("lostpointercapture",up);
-  list.addEventListener("pointerover",function(e){if(e.pointerType==="touch"||scrub)return;var r=e.target.closest("[data-index]");if(r&&+r.dataset.index!==active)setActive(+r.dataset.index)});
-  root.addEventListener("animationend",e=>{if(e.animationName==="gs-swap")root.removeAttribute("data-swap")});
-  return {set:function(i){setSel(i)}};
-}
 
-/* ===== RubberSegment (React Bits) porté en JS natif + GSAP ===== */
-function rubberSegment(track,onChange){
-  var INSET=4,DILATE=.19,HANDOFF=.15,FLICK=110,MAXV=2000,DEAD=4,SLOP=10,RUB=.55,SQUASH=2,GLIDE=60,SPEED=.75,STRETCH=.55;
-  var items=[].slice.call(track.querySelectorAll("button.rseg-item")),thumb=track.querySelector(".rseg-thumb");
-  var reduceM=matchMedia("(prefers-reduced-motion: reduce)").matches,G=window.gsap;
-  var st={l:0,r:0},slots=[],innerW=0,committed=0,gen=0,hand=0,drag=null,box=null,tw=[];
-  var clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),T=s=>s/SPEED;
-  var rubber=(o,d)=>(o*d*RUB)/(d+RUB*Math.abs(o));
-  var project=v=>{var d=1-.1*Math.pow(.05,GLIDE/100);return((v/1000)*d)/(1-d)};
-  function render(){thumb.style.clipPath="inset(0 "+Math.max(0,innerW-st.r)+"px 0 "+Math.max(0,st.l)+"px round 999px)"}
-  function kill(){tw.forEach(x=>x&&x.kill());tw=[];clearTimeout(hand)}
-  function jump(i){var s=slots[i];if(!s)return;kill();gen++;st.l=s.l;st.r=s.r;render()}
-  function measure(){var rc=track.getBoundingClientRect();box=rc;innerW=rc.width-INSET*2;
-    slots=items.map(el=>{var r=el.getBoundingClientRect();return{l:r.left-rc.left-INSET,r:r.right-rc.left-INSET}});
-    if(!drag)jump(committed)}
-  function to(k,v,dur,ease){if(!G){st[k]=v;render();return Promise.resolve()}
-    return new Promise(res=>{tw.push(G.to(st,{[k]:v,duration:dur,ease:ease||"expo.out",onUpdate:render,onComplete:res,overwrite:false}))})}
-  function setActive(i,focus){items.forEach((b,k)=>{b.setAttribute("aria-checked",k===i);b.tabIndex=k===i?0:-1});if(focus)items[i].focus({preventScroll:true});
-    var sc=track.parentNode,b=items[i];if(sc.scrollWidth>sc.clientWidth){var x=b.offsetLeft-(sc.clientWidth-b.offsetWidth)/2;sc.scrollTo({left:x,behavior:reduceM?"auto":"smooth"})}}
-  function commit(i,focus){var ch=i!==committed;committed=i;setActive(i,focus);if(ch)onChange(items[i].getAttribute("data-filter"),i)}
-  function land(i,flick,sq){var b=slots[i];if(!b)return;var g=++gen;
-    G&&tw.forEach(x=>x&&x.kill());tw=[];
-    var dir=Math.sign((b.l+b.r)/2-(st.l+st.r)/2)||1,lead=dir>0?"r":"l",trail=dir>0?"l":"r";
-    to(lead,b[lead],T(flick?.45:.4),flick?"back.out(1.2)":"power3.out");
-    if(!sq||!SQUASH){to(trail,b[trail],T(.4),"power3.out");return}
-    to(trail,b[trail]+dir*SQUASH,T(.4),"power3.out").then(()=>{if(gen===g)to(trail,b[trail],T(.2),"power2.out")})}
-  function travel(a,b){a=slots[a];var bb=slots[b];if(!a||!bb)return;kill();gen++;
-    if(reduceM||!G){st.l=bb.l;st.r=bb.r;render();return}
-    to("l",bb.l+(Math.min(a.l,bb.l)-bb.l)*STRETCH,T(DILATE),"power2.out");to("r",bb.r+(Math.max(a.r,bb.r)-bb.r)*STRETCH,T(DILATE),"power2.out");
-    hand=setTimeout(()=>land(b,false,true),T(HANDOFF)*1000)}
-  var lx=e=>e.clientX-(box?box.left:0)-INSET;
-  function velocity(h,now){var r=h.filter(p=>now-p[0]<=100);if(r.length<2)return 0;var a=r[0],b=r[r.length-1];return b[0]-a[0]>=8?((b[1]-a[1])/(b[0]-a[0]))*1000:0}
-  function nearest(x){var best=0;for(var i=1;i<slots.length;i++)if(Math.abs((slots[i].l+slots[i].r)/2-x)<Math.abs((slots[best].l+slots[best].r)/2-x))best=i;return best}
-  items.forEach(function(btn,i){
-    btn.addEventListener("pointerdown",function(e){if(drag||e.button!==0)return;box=track.getBoundingClientRect();
-      try{btn.setPointerCapture(e.pointerId)}catch(_){}
-      var x=lx(e),onThumb=x>=st.l&&x<=st.r;
-      drag={id:e.pointerId,x0:x,slot:i,onThumb:onThumb,live:false,off:0,w:0,h:[[e.timeStamp,x]],el:btn};
-      if(onThumb){kill();gen++}else if(!reduceM)btn.dataset.pressed=""});
-    btn.addEventListener("keydown",function(e){var last=items.length-1,n=null;
-      if(e.key==="ArrowRight"||e.key==="ArrowDown")n=Math.min(last,committed+1);else if(e.key==="ArrowLeft"||e.key==="ArrowUp")n=Math.max(0,committed-1);
-      else if(e.key==="Home")n=0;else if(e.key==="End")n=last;
-      if(n===null)return;e.preventDefault();if(n===committed)return;var from=committed;commit(n,true);travel(from,n)});
-  });
-  track.addEventListener("pointermove",function(e){var d=drag;if(!d||e.pointerId!==d.id||!d.onThumb)return;var x=lx(e);
-    d.h.push([e.timeStamp,x]);if(d.h.length>8)d.h.shift();
-    if(!d.live){if(Math.abs(x-d.x0)<DEAD)return;d.live=true;d.off=x-st.l;d.w=st.r-st.l;track.dataset.held=""}
-    var l=x-d.off,maxL=innerW-d.w;
-    if(reduceM){var c=clamp(l,0,maxL);st.l=c;st.r=c+d.w}
-    else if(l<0){st.l=0;st.r=d.w-rubber(-l,d.w)}
-    else if(l>maxL){st.r=innerW;st.l=maxL+rubber(l-maxL,d.w)}
-    else{st.l=l;st.r=l+d.w}
-    render()});
-  function release(){var d=drag;drag=null;delete track.dataset.held;if(d&&d.el)delete d.el.dataset.pressed;return d}
-  track.addEventListener("pointerup",function(e){var d=drag;if(!d||e.pointerId!==d.id)return;release();var x=lx(e);
-    if(!d.live){if(Math.abs(x-d.x0)<=SLOP&&d.slot!==committed){var from=committed;commit(d.slot);travel(from,d.slot)}return}
-    var v=clamp(velocity(d.h,e.timeStamp),-MAXV,MAXV),flick=Math.abs(v)>FLICK;
-    var n=nearest((st.l+st.r)/2+project(v));if(flick&&n===committed)n=clamp(n+Math.sign(v),0,items.length-1);
-    commit(n);if(reduceM)jump(n);else land(n,flick,flick)});
-  function cancel(e){var d=drag;if(!d||e.pointerId!==d.id)return;release();if(!d.live)return;if(reduceM)jump(committed);else land(committed,false,false)}
-  track.addEventListener("pointercancel",cancel);track.addEventListener("lostpointercapture",cancel);
-  measure();
-  if(window.ResizeObserver)new ResizeObserver(measure).observe(track);
-  if(document.fonts)document.fonts.ready.then(measure);
-  return {set:function(i){committed=i;setActive(i,false);jump(i)}};
-}
 
 var ticking=false;
 function onScroll(){
@@ -2004,7 +1828,7 @@ window.addEventListener("resize",function(){sizeCta();onScroll()});
   function off(){if(!cur)return;var el=cur;var wait=Math.max(0,450-(Date.now()-t0));clearTimeout(timer);timer=setTimeout(function(){el.classList.remove("tap")},wait);cur=null}
   document.addEventListener("pointerdown",function(e){
     if(e.pointerType==="mouse")return;
-    var b=e.target.closest(".fill");if(!b){var tt=e.target.closest(".to-top");if(tt)b=tt.querySelector(".fill")}
+    var b=e.target.closest(".fill");
     if(!b||b.closest(".cta-card,.mc"))return;
     clearTimeout(timer);if(cur&&cur!==b)cur.classList.remove("tap");
     cur=b;t0=Date.now();b.classList.add("tap");
@@ -2019,7 +1843,7 @@ function curPath(){
   var h=PATH_MODE?location.pathname.replace(/^\/en(?=\/|$)/,"").replace(/index\.html$/,""):(location.hash||"#/").replace(/^#/,"");
   if(h.charAt(0)!=="/")h="/";
   /* segments anglais -> chemins internes */
-  return h.replace(/^\/(projects|about)(?=\/|$)/,function(m,x){return x==="projects"?"/projets":"/a-propos"});
+  return h.replace(/^\/(projects|about|legal-notice)(?=\/|$)/,function(m,x){return x==="projects"?"/projets":x==="about"?"/a-propos":"/mentions-legales"});
 }
 /* Titre et description de chaque page (balises title et meta description) */
 function clip(x,n){x=String(x||"").replace(/\s+/g," ").trim();if(x.length<=n)return x;x=x.slice(0,n-1);return x.slice(0,x.lastIndexOf(" ")).replace(/[,;.\s]+$/,"")+"\u2026"}
@@ -2030,6 +1854,7 @@ function pageMeta(parts,p){
   if(p){d=L(p.description);var c=L(p.category||CAT);return {title:p.name+", "+c.charAt(0).toLowerCase()+c.slice(1)+" | CD Pixel Studio",desc:clip(Array.isArray(d)?d[0]:d,158)}}
   if(parts[0]==="a-propos")return {title:t("tAbout")+" | "+who,desc:clip(t("aboutLead"),158)};
   if(parts[0]==="contact")return {title:t("tContact")+" | "+who,desc:t("metaContact")};
+  if(parts[0]==="mentions-legales")return {title:t("tLegal")+" | CD Pixel Studio",desc:LANG==="en"?"Legal notice of the CD Pixel Studio portfolio: publisher and host.":"Mentions légales du portfolio CD Pixel Studio : éditeur et hébergeur."};
   return {title:t("nfTitle")+" | CD Pixel Studio",desc:t("metaHome")};
 }
 /* Contenu d'une page à partir de son chemin */
@@ -2043,6 +1868,7 @@ function resolve(path){
   }
   else if(parts[0]==="contact"){html=pageContact();nav="contact"}
   else if(parts[0]==="a-propos"){html=pageAbout();nav="a-propos"}
+  else if(parts[0]==="mentions-legales"){html=pageLegal();nav="legal"}
   else{html=pageNotFound();nav=""}
   var m=pageMeta(nav===""?["404"]:parts,p);
   return {parts:parts,html:html,nav:nav,title:m.title,desc:m.desc};
@@ -2086,7 +1912,6 @@ document.addEventListener("click",function(e){
     var st=document.querySelector(".copy-status");
     copyText(c.getAttribute("data-copy")).then(function(){if(c.hasAttribute("data-copy-icon")){c.classList.add("is-copied");clearTimeout(c._t);c._t=setTimeout(()=>c.classList.remove("is-copied"),2200)}else c.textContent=t("copied");if(st)st.textContent=t("copyOk")},function(){if(st)st.textContent=t("copyFail")});
   }
-  if(e.target.closest(".to-top"))window.scrollTo({top:0,behavior:reduce?"auto":"smooth"});
   if(e.target.closest(".lang-btn")){
     var here=curPath();
     LANG=LANG==="fr"?"en":"fr";
@@ -2246,7 +2071,7 @@ else window.addEventListener("hashchange",route);
 function fillOrigin(e){
   var el=e.target;
   if(!(el instanceof Element))return;
-  var f=el.classList.contains("fill")?el:(el.classList.contains("to-top")?el.querySelector(".fill"):null);
+  var f=el.classList.contains("fill")?el:null;
   if(!f)return;
   var r=f.getBoundingClientRect();
   var cl=v=>Math.max(0,Math.min(100,v)).toFixed(1)+"%";
@@ -2337,7 +2162,7 @@ window.__prerender=function(path){var r=resolve(path);return {html:r.html,title:
   var c=document.createElement("div");c.className="cur";c.setAttribute("aria-hidden","true");c.innerHTML='<span class="cur-l"></span>';document.body.appendChild(c);
   document.documentElement.classList.add("has-cur");
   var lab=c.querySelector(".cur-l"),x=-100,y=-100,tx=-100,ty=-100,shown=false;
-  var BTN=".mc,.ct-chip,.fill,.brand,.rseg-item,.gsel-trigger,.vb,.skc-dot,.stp-bar,.chip,.ct-copy,.cta-card",CARD="a.proj,.skc-slide,.ct-soc";
+  var BTN=".mc,.ct-chip,.fill,.brand,.vb,.skc-dot,.chip,.ct-copy,.cta-card",CARD="a.proj,.skc-slide,.ct-soc";
   function probe(el){var hit=el&&el.closest&&el.closest(CARD+","+BTN),card=hit&&hit.matches(CARD),btn=hit&&!card;
     c.classList.toggle("is-card",!!card);c.classList.toggle("is-btn",!!btn);
     if(card)lab.textContent=hit.matches(".ct-soc")?t("cursorVisit"):t("cursorCard")}
